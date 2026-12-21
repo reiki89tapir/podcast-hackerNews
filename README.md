@@ -9,4 +9,3 @@ Hacker News トップ30記事（ポイント数・コメント欄の議論含む
 - `alexa.json` — Amazon Alexa カスタムスキル / フラッシュニュース用 JSON フィード
 - `cover.png` — Podcast カバーアート（1400×1400px）
 
-※本リポジトリの配信ファイルは Google Apps Script (`podcast-hackerNews`) により毎朝 02:30 JST に自動更新されます。
